@@ -1,0 +1,121 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(255, 255, 255);
+  color: #000000;
+}
+#main {
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+button {
+  padding: 12.5px 30px;
+  border: 0;
+  border-radius: 100px;
+  background-color: #2ba8fb;
+  color: #ffffff;
+  font-weight: Bold;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+}
+
+button:hover {
+  background-color: #6fc5ff;
+  box-shadow: 0 0 20px #6fc5ff50;
+  transform: scale(1.1);
+}
+
+button:active {
+  background-color: #3d94cf;
+  transition: all 0.25s;
+  -webkit-transition: all 0.25s;
+  box-shadow: none;
+  transform: scale(0.98);
+}
+#input-ui{
+    display: flex;
+    gap: 10px;
+}
+.input {
+ border: none;
+ padding: 1rem;
+ border-radius: 1rem;
+ background: #e8e8e8;
+ box-shadow: 10px 10px 40px #c5c5c5,
+		-20px -20px 60px #ffffff;
+ transition: 0.3s;
+ width: 300px;
+}
+
+
+ .input:focus {
+ outline-color: #e8e8e8;
+ background: #e8e8e8;
+ box-shadow: inset 20px 20px 60px #c5c5c5,
+             inset -20px -20px 60px #ffffff;
+ transition: 0.3s;
+}
+
+
+.weather-card {
+  width: 100%;
+  text-align: center;
+  border-radius: 1.5rem;
+  padding: 2rem 1rem;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+.city-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.temperature {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+  .humidity {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  color: rgb(0, 140, 255);
+  font-weight: 500;
+}
+
+
+.condition {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  opacity: 0.8;
+  align-items: center;
+  color: rgb(14, 15, 4);
+}
+
+.icon {
+  font-size: 3rem;
+  margin-top: 0.8rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+
+
